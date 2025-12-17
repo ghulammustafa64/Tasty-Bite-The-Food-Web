@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Tasty Bite</title>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo-container">
+            <span class="logo-white">Tasty</span>
+            <span class="logo-yellow">Bite.</span>
+        </div>
+
+        <div class="nav-links-container" id="navLinks">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-buttons">
+                <button class="create-meal-btn">Create Meal</button>
+                <button class="order-now-btn">Order Now</button>
+            </div>
+        </div>
+
+        <div class="desktop-buttons">
+            <button class="create-meal-btn">Create Meal</button>
+            <button class="order-now-btn">Order Now ➜</button>
+        </div>
+
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="hero-content reveal">
+            <h1>Fresh, Hot & <br> Delicious <br> Served Fast!</h1>
+            <p>Experience the crunch of real flavor. Order your favorite meals with just one click and enjoy doorstep delivery.</p>
+            <button class="hero-cta">Book Your Table</button>
+        </div>
+        <div class="hero-image reveal">
+            <img src="./assets/heronew.avif" alt="Delicious Burger">
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <h2 class="section-title reveal">Our Menu</h2>
+        <div class="carousel-wrapper reveal">
+            <button class="nav-btn prev-btn" id="prevBtn" disabled>
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="carousel-container">
+                <div class="carousel-track" id="track">
+                    
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/zinger.avif" alt="Zinger Burger">
+                            </div>
+                            <div class="card-content">
+                                <h3>Zinger Burger</h3>
+                                <p class="desc">Crispy chicken with spicy mayo.</p>
+                                <div class="price">Rs. 450</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/burger2.avif" alt="Mighty Zinger">
+                            </div>
+                            <div class="card-content">
+                                <h3>Mighty Zinger</h3>
+                                <p class="desc">Mega crunchy double patty.</p>
+                                <div class="price">Rs. 1200</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/friedchiken.avif" alt="Fried Chicken">
+                            </div>
+                            <div class="card-content">
+                                <h3>Fried Chicken</h3>
+                                <p class="desc">Golden crispy fried pieces.</p>
+                                <div class="price">Rs. 350</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/cola.webp" alt="Cold Drink">
+                            </div>
+                            <div class="card-content">
+                                <h3>Chilled Cola</h3>
+                                <p class="desc">Refreshing icy cold drink.</p>
+                                <div class="price">Rs. 100</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/sundae.avif" alt="Sundae">
+                            </div>
+                            <div class="card-content">
+                                <h3>Choco Sundae</h3>
+                                <p class="desc">Vanilla with fudge syrup.</p>
+                                <div class="price">Rs. 250</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/hotdog.avif" alt="Hot Dog">
+                            </div>
+                            <div class="card-content">
+                                <h3>Spicy Hot Dog</h3>
+                                <p class="desc">Grilled sausage with mustard.</p>
+                                <div class="price">Rs. 300</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/garlic.webp" alt="Garlic Bread">
+                            </div>
+                            <div class="card-content">
+                                <h3>Garlic Bread</h3>
+                                <p class="desc">Oven baked with herbs.</p>
+                                <div class="price">Rs. 150</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="card-inner">
+                            <div class="image-box">
+                                <img src="./assets/platter.avif" alt="Platter">
+                            </div>
+                            <div class="card-content">
+                                <h3>BBQ Platter</h3>
+                                <p class="desc">Mix of tikka and kebabs.</p>
+                                <div class="price">Rs. 1500</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="nav-btn next-btn" id="nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <section class="offers-section" id="offers">
+        <div class="offers-container">
+            <div class="section-header reveal">
+                <h2 class="main-headline">TODAY’S HOT DEALS!</h2>
+                <p class="subtext">Limited time only</p>
+            </div>
+            <div class="slider-wrapper reveal">
+                <div class="slider-track" id="sliderTrack">
+                    
+                    <div class="offer-card">
+                        <div class="discount-badge">
+                            <span>40%</span> <small>OFF</small>
+                        </div>
+                        <div class="img-box">
+                            <img src="./assets/pizza1.avif" alt="Family Feast Pizza">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Family Feast</h3>
+                            <p class="card-desc">2 Large Pizzas, Garlic Bread & 1.5L Coke.</p>
+                            <div class="card-footer">
+                                <span class="price">Rs. 2499</span>
+                                <button class="add-btn cart-btn">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="discount-badge">
+                            <span>20%</span> <small>OFF</small>
+                        </div>
+                        <div class="img-box">
+                            <img src="./assets/fried2.avif" alt="Fried Chicken Bucket">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Weekend Bucket</h3>
+                            <p class="card-desc">9 Pcs Crispy Chicken, Fries & Coleslaw.</p>
+                            <div class="card-footer">
+                                <span class="price">Rs. 1850</span>
+                                <button class="add-btn cart-btn">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="offer-card">
+                        <div class="discount-badge">
+                            <span>25%</span> <small>OFF</small>
+                        </div>
+                        <div class="img-box">
+                            <img src="./assets/discount-burger.avif" alt="Burger Blast">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Burger Blast</h3>
+                            <p class="card-desc">Double Cheese Burger with Large Fries.</p>
+                            <div class="card-footer">
+                                <span class="price">Rs. 890</span>
+                                <button class="add-btn cart-btn">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bestsellers-section" id="bestSellers">
+        <div class="bs-container">
+            <div class="bs-header reveal">
+                <span class="sub-heading">Customer Favorites</span>
+                <h2 class="main-heading">Top Rated Best Sellers</h2>
+                <div class="heading-line"></div>
+            </div>
+            <div class="bs-grid reveal">
+                
+                <div class="food-card">
+                    <div class="card-badge"><i class="fas fa-fire"></i> Hot</div>
+                    <div class="image-wrapper">
+                        <img src="./assets/discount-burger.avif" alt="Double Cheese Burger">
+                    </div>
+                    <div class="card-details">
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(120 Reviews)</span>
+                        </div>
+                        <h3 class="food-title">Double Cheese Burger</h3>
+                        <p class="food-desc">Juicy beef patty with double cheddar cheese.</p>
+                        <div class="price-row">
+                            <span class="price">Rs. 850</span>
+                            <button class="cart-btn"><i class="fas fa-shopping-cart"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="card-badge" style="background: #ffb80e;">Top</div>
+                    <div class="image-wrapper">
+                        <img src="./assets/pizz.avif" alt="Pepperoni Pizza">
+                    </div>
+                    <div class="card-details">
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(250 Reviews)</span>
+                        </div>
+                        <h3 class="food-title">Classic Pepperoni</h3>
+                        <p class="food-desc">Spicy pepperoni with mozzarella cheese.</p>
+                        <div class="price-row">
+                            <span class="price">Rs. 1400</span>
+                            <button class="cart-btn"><i class="fas fa-shopping-cart"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="image-wrapper">
+                        <img src="./assets/buffelo.avif" alt="Spicy Wings">
+                    </div>
+                    <div class="card-details">
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            <span>(95 Reviews)</span>
+                        </div>
+                        <h3 class="food-title">Buffalo Wings</h3>
+                        <p class="food-desc">Tossed in our signature spicy red sauce.</p>
+                        <div class="price-row">
+                            <span class="price">Rs. 450</span>
+                            <button class="cart-btn"><i class="fas fa-shopping-cart"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="food-card">
+                    <div class="card-badge"><i class="fas fa-heart"></i> New</div>
+                    <div class="image-wrapper">
+                        <img src="./assets/roti.avif" alt="Chicken Wrap">
+                    </div>
+                    <div class="card-details">
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(80 Reviews)</span>
+                        </div>
+                        <h3 class="food-title">Zinger Wrap</h3>
+                        <p class="food-desc">Crispy chicken strips with mayo and lettuce.</p>
+                        <div class="price-row">
+                            <span class="price">Rs. 550</span>
+                            <button class="cart-btn"><i class="fas fa-shopping-cart"></i> Add</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose-section">
+        <div class="why-choose-container reveal">
+            <div class="why-image">
+                <img src="./assets/chef.avif" alt="Master Chef">
+            </div>
+            <div class="why-content">
+                <h1 class="why-title">Why Choose Tasty Bite?</h1>
+                <p class="why-subtitle">We don't just cook; we craft experiences.</p>
+                
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-carrot"></i></div>
+                        <div class="feature-text">
+                            <h3>Fresh Ingredients Daily</h3>
+                            <p>Sourced locally every morning for peak freshness.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-motorcycle"></i></div>
+                        <div class="feature-text">
+                            <h3>30-Minute Delivery</h3>
+                            <p>Hot and fresh at your door, promised.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-user-graduate"></i></div>
+                        <div class="feature-text">
+                            <h3>Certified Chefs</h3>
+                            <p>Masters of taste preparing your meal.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h2 class="footer-logo">TASTY BITE</h2>
+                <p class="footer-desc">
+                    Serving happiness since 2025. We believe in quality, taste, and the joy of sharing good food with great people.
+                </p>
+            </div>
+
+            <div class="footer-col links-col">
+                <h3 class="footer-heading">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#menu"><i class="fas fa-chevron-right"></i> Our Menu</a></li>
+                    <li><a href="#offers"><i class="fas fa-chevron-right"></i> Offers</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3 class="footer-heading">Contact Us</h3>
+                <ul class="contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> <span>Kharadar Food Street, Karachi</span></li>
+                    <li><i class="fas fa-phone-alt"></i> <span>+92 300 3523374</span></li>
+                    <li><i class="fas fa-envelope"></i> <span>support@tastybite.com</span></li>
+                </ul>
+            </div>
+
+            <div class="footer-col hours-col">
+                <h3 class="footer-heading">Opening Hours</h3>
+                <div class="time-box">
+                    <i class="far fa-clock"></i>
+                    <span>10:00 AM – 02:00 AM</span>
+                </div>
+                <p class="sub-hours">Open Daily for Dine-in & Delivery</p>
+                <div class="footer-images-row">
+                    <img src="./assets/footer-pizza.avif" alt="Food 1">
+                    <img src="./assets/footer2.avif" alt="Food 2">
+                    <img src="./assets/footer3.avif" alt="Food 3">
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="bottom-container">
+                <p class="copyright">© 2025 <strong>Tasty Bite</strong>. All rights reserved.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+</html>
